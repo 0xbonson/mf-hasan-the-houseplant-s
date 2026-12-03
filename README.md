@@ -9,7 +9,7 @@ text entry for the make.fun bounty u-anik-hasan-the-houseplant-s-complaint-one-l
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 ---
