@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = "Seven days dry. My leaves are folded into envelopes addressed to your apologies.";
+const entry = "Day seven: my soil asked the carpet for custody.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
